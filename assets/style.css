@@ -102,7 +102,22 @@ a:hover>.name,a:focus-visible>.name{opacity:1}
 .tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
 .tile b{font:600 1.05rem var(--display);color:var(--gold);display:block;margin-bottom:8px}
 .tile p{color:var(--muted);font-size:.87rem}
-.close-cta{text-align:center}
+.close-cta,.about-teaser{text-align:center}
+.about-teaser p:not(.eyebrow){color:var(--muted);max-width:620px;margin:12px auto 28px}
+.about-top{max-width:900px;margin:0 auto;padding:130px var(--pad) 40px;text-align:center}
+.about-top h1{margin-bottom:14px}
+.about-lead{color:var(--gold);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:26px}
+.about-top>p:not(.about-lead):not(.eyebrow){color:#c6c5bf;font-size:1.04rem}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:30px 0 6px}
+.pills span{border:1px solid var(--line);border-radius:99px;padding:7px 18px;font-size:.82rem;color:var(--muted)}
+.about-top .actions{margin-top:30px}
+.band-note{color:var(--muted);margin-top:6px}
+a.craft{display:block;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+a.craft b{text-decoration:none}
+a.craft p{text-decoration:none}
+a.craft:hover{border-color:var(--gold);transform:translateY(-3px)}
+a.craft span{display:block;margin-top:14px;font-size:.78rem;color:var(--gold)}
+a.craft span::after{content:' \2192'}
 .close-cta p{color:var(--muted);margin:12px 0 28px}
 
 /* category pages */
